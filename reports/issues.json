@@ -1,0 +1,65 @@
+[
+  {
+    "provider": "github-mock",
+    "fingerprint": "1a4fc29b089220da0baf03a2adefaec792d1d0fcf0f6d2b3ba2d0447bfcbdaa8",
+    "body": "ASSESSMENT MODE: SIMULATION\n\n<!-- m365sec:1a4fc29b089220da0baf03a2adefaec792d1d0fcf0f6d2b3ba2d0447bfcbdaa8 -->\n\n**Finding ID:** 1a4fc29b089220da0baf03a2adefaec792d1d0fcf0f6d2b3ba2d0447bfcbdaa8  \n**SCuBA control ID:** MS.TEAMS.1.1v1  \n**Service:** TEAMS  \n**Severity:** MEDIUM  \n**Priority:** P2  \n**Affected resource:** Tenant configuration (aggregate)  \n**Detection date:** 2026-09-19T02:30:40.062525+00:00  \n**Expected state:** External meeting participants SHOULD NOT be enabled to request control of shared desktops or windows.  \n**Observed state:** FAIL  \n**Security consequence:** External participants taking desktop control can act through a meeting host session.  \n**Recommended remediation:** Disable external participant control requests in all applicable meeting policies; test a pilot meeting.  \n**Rollback considerations:** Restore the exact exported pre-change configuration under a separate approved change; reassess after rollback.  \n**Verification procedure:** Fresh ScubaGear PASS plus independent configuration read; see verification contract.  \n**Assessment ID:** simulation-reassessment-16a6ce1917ec  \n**Workflow state:** NEW  \n**Evidence:** 53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee; 8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468; 018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b  \n**Evidence access:** Authorized reviewer must open the private evidence store; raw tenant output is not published.  ",
+    "html_url": "",
+    "number": 1,
+    "state": "open",
+    "title": "[SIMULATION] MS.TEAMS.1.1v1 Restrict external desktop control"
+  },
+  {
+    "provider": "github-mock",
+    "fingerprint": "45e96348b27d88b45ce933364962bf3c631985bfce7303ec40184e0dc77b8a7b",
+    "body": "ASSESSMENT MODE: SIMULATION\n\n<!-- m365sec:45e96348b27d88b45ce933364962bf3c631985bfce7303ec40184e0dc77b8a7b -->\n\n**Finding ID:** 45e96348b27d88b45ce933364962bf3c631985bfce7303ec40184e0dc77b8a7b  \n**SCuBA control ID:** MS.AAD.3.6v1  \n**Service:** AAD  \n**Severity:** HIGH  \n**Priority:** P1  \n**Affected resource:** Tenant configuration (aggregate)  \n**Detection date:** 2026-09-19T02:30:40.062525+00:00  \n**Expected state:** Phishing-resistant MFA SHALL be required for highly privileged roles.  \n**Observed state:** FAIL  \n**Security consequence:** Phishable privileged credentials can give an attacker tenant administration access.  \n**Recommended remediation:** Pilot phishing-resistant authentication strength for privileged roles; validate emergency access.  \n**Rollback considerations:** Restore the exact exported pre-change configuration under a separate approved change; reassess after rollback.  \n**Verification procedure:** Fresh ScubaGear PASS plus independent configuration read; see verification contract.  \n**Assessment ID:** simulation-reassessment-16a6ce1917ec  \n**Workflow state:** NEW  \n**Evidence:** 53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee; 8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468; 018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b  \n**Evidence access:** Authorized reviewer must open the private evidence store; raw tenant output is not published.  ",
+    "html_url": "",
+    "number": 2,
+    "state": "open",
+    "title": "[SIMULATION] MS.AAD.3.6v1 Protect privileged sign-ins"
+  },
+  {
+    "provider": "github-mock",
+    "fingerprint": "57fb2522fa3788a3acd5fd802c074535dbc58925fad96d8686a95d0c74ee7c39",
+    "body": "ASSESSMENT MODE: SIMULATION\n\n<!-- m365sec:57fb2522fa3788a3acd5fd802c074535dbc58925fad96d8686a95d0c74ee7c39 -->\n\n**Finding ID:** 57fb2522fa3788a3acd5fd802c074535dbc58925fad96d8686a95d0c74ee7c39  \n**SCuBA control ID:** MS.SHAREPOINT.1.1v1  \n**Service:** SHAREPOINT  \n**Severity:** HIGH  \n**Priority:** P1  \n**Affected resource:** Tenant configuration (aggregate)  \n**Detection date:** 2026-09-19T02:30:40.062525+00:00  \n**Expected state:** External sharing for SharePoint SHALL be limited to \"Existing guests\" or \"Only people in your organization\".  \n**Observed state:** FAIL  \n**Security consequence:** Broad external sharing increases the chance of unauthorized document disclosure.  \n**Recommended remediation:** Set SharePoint tenant sharing to Existing guests or organization only; review site overrides.  \n**Rollback considerations:** Restore the exact exported pre-change configuration under a separate approved change; reassess after rollback.  \n**Verification procedure:** Fresh ScubaGear PASS plus independent configuration read; see verification contract.  \n**Assessment ID:** simulation-reassessment-16a6ce1917ec  \n**Workflow state:** NEW  \n**Evidence:** 53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee; 8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468; 018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b  \n**Evidence access:** Authorized reviewer must open the private evidence store; raw tenant output is not published.  ",
+    "html_url": "",
+    "number": 3,
+    "state": "open",
+    "title": "[SIMULATION] MS.SHAREPOINT.1.1v1 Restrict SharePoint sharing"
+  },
+  {
+    "provider": "github-mock",
+    "fingerprint": "80b1bb7058bba06444d27ea0087e8e7ceece4cc6feb7b2a7769fe1ed128f7f38",
+    "body": "ASSESSMENT MODE: SIMULATION\n\n<!-- m365sec:80b1bb7058bba06444d27ea0087e8e7ceece4cc6feb7b2a7769fe1ed128f7f38 -->\n\n**Finding ID:** 80b1bb7058bba06444d27ea0087e8e7ceece4cc6feb7b2a7769fe1ed128f7f38  \n**SCuBA control ID:** MS.AAD.1.1v1  \n**Service:** AAD  \n**Severity:** HIGH  \n**Priority:** P1  \n**Affected resource:** Tenant configuration (aggregate)  \n**Detection date:** 2026-09-19T02:30:40.062525+00:00  \n**Expected state:** Legacy authentication SHALL be blocked.  \n**Observed state:** FAIL  \n**Security consequence:** Legacy protocols can expose accounts to password-only attacks.  \n**Recommended remediation:** Pilot a blocking Conditional Access policy after reviewing legacy sign-ins and emergency access exclusions.  \n**Rollback considerations:** Restore the exact exported pre-change configuration under a separate approved change; reassess after rollback.  \n**Verification procedure:** Fresh ScubaGear PASS plus independent configuration read; see verification contract.  \n**Assessment ID:** simulation-reassessment-16a6ce1917ec  \n**Workflow state:** NEW  \n**Evidence:** 53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee; 8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468; 018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b  \n**Evidence access:** Authorized reviewer must open the private evidence store; raw tenant output is not published.  ",
+    "html_url": "",
+    "number": 4,
+    "state": "open",
+    "title": "[SIMULATION] MS.AAD.1.1v1 Block legacy authentication"
+  },
+  {
+    "provider": "github-mock",
+    "fingerprint": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "body": "ASSESSMENT MODE: SIMULATION\n\n<!-- m365sec:ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb -->\n\n**Finding ID:** ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb  \n**SCuBA control ID:** MS.TEAMS.4.1v1  \n**Service:** TEAMS  \n**Severity:** MEDIUM  \n**Priority:** P2  \n**Affected resource:** Tenant configuration (aggregate)  \n**Detection date:** 2026-09-19T02:30:40.062525+00:00  \n**Expected state:** Teams email integration SHALL be disabled.  \n**Observed state:** PASS  \n**Security consequence:** Channel email integration can route sensitive collaboration content through external email gateways.  \n**Recommended remediation:** Set-CsTeamsClientConfiguration -Identity Global -AllowEmailIntoChannel $false  \n**Rollback considerations:** Restore the exact exported pre-change configuration under a separate approved change; reassess after rollback.  \n**Verification procedure:** Fresh ScubaGear PASS plus independent configuration read; see verification contract.  \n**Assessment ID:** simulation-reassessment-16a6ce1917ec  \n**Workflow state:** CLOSED  \n**Evidence:** 53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee; 8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468; 018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b  \n**Evidence access:** Authorized reviewer must open the private evidence store; raw tenant output is not published.  ",
+    "html_url": "",
+    "number": 5,
+    "state": "closed",
+    "title": "[SIMULATION] MS.TEAMS.4.1v1 Disable channel email integration"
+  },
+  {
+    "provider": "github-mock",
+    "fingerprint": "bf7115208eea67e3a475b101bb8e58cb9158ebabb6b0ff310deebf3e86087bf0",
+    "body": "ASSESSMENT MODE: SIMULATION\n\n<!-- m365sec:bf7115208eea67e3a475b101bb8e58cb9158ebabb6b0ff310deebf3e86087bf0 -->\n\n**Finding ID:** bf7115208eea67e3a475b101bb8e58cb9158ebabb6b0ff310deebf3e86087bf0  \n**SCuBA control ID:** MS.EXO.7.1v1  \n**Service:** EXO  \n**Severity:** MEDIUM  \n**Priority:** P2  \n**Affected resource:** Tenant configuration (aggregate)  \n**Detection date:** 2026-09-19T02:30:40.062525+00:00  \n**Expected state:** External sender warnings SHALL be implemented.  \n**Observed state:** FAIL  \n**Security consequence:** Missing external-sender warnings make impersonation emails harder for users to recognize.  \n**Recommended remediation:** Enable external sender identification after reviewing any transport-rule based equivalent and exclusions.  \n**Rollback considerations:** Restore the exact exported pre-change configuration under a separate approved change; reassess after rollback.  \n**Verification procedure:** Fresh ScubaGear PASS plus independent configuration read; see verification contract.  \n**Assessment ID:** simulation-reassessment-16a6ce1917ec  \n**Workflow state:** NEW  \n**Evidence:** 53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee; 8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468; 018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b  \n**Evidence access:** Authorized reviewer must open the private evidence store; raw tenant output is not published.  ",
+    "html_url": "",
+    "number": 6,
+    "state": "open",
+    "title": "[SIMULATION] MS.EXO.7.1v1 Enable external sender warnings"
+  },
+  {
+    "provider": "github-mock",
+    "fingerprint": "dd87119d792c2c3392795223beeba793023a408a2ffd437924567e8404810a46",
+    "body": "ASSESSMENT MODE: SIMULATION\n\n<!-- m365sec:dd87119d792c2c3392795223beeba793023a408a2ffd437924567e8404810a46 -->\n\n**Finding ID:** dd87119d792c2c3392795223beeba793023a408a2ffd437924567e8404810a46  \n**SCuBA control ID:** MS.EXO.5.1v1  \n**Service:** EXO  \n**Severity:** HIGH  \n**Priority:** P1  \n**Affected resource:** Tenant configuration (aggregate)  \n**Detection date:** 2026-09-19T02:30:40.062525+00:00  \n**Expected state:** SMTP AUTH SHALL be disabled.  \n**Observed state:** FAIL  \n**Security consequence:** SMTP AUTH exposure can enable unauthorized outbound mail through compromised accounts.  \n**Recommended remediation:** Inventory devices and applications; disable tenant and mailbox SMTP AUTH exceptions after migration.  \n**Rollback considerations:** Restore the exact exported pre-change configuration under a separate approved change; reassess after rollback.  \n**Verification procedure:** Fresh ScubaGear PASS plus independent configuration read; see verification contract.  \n**Assessment ID:** simulation-reassessment-16a6ce1917ec  \n**Workflow state:** NEW  \n**Evidence:** 53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee; 8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468; 018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b  \n**Evidence access:** Authorized reviewer must open the private evidence store; raw tenant output is not published.  ",
+    "html_url": "",
+    "number": 7,
+    "state": "open",
+    "title": "[SIMULATION] MS.EXO.5.1v1 Disable SMTP AUTH"
+  }
+]

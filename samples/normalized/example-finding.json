@@ -1,0 +1,86 @@
+{
+  "finding_id": "1a4fc29b089220da0baf03a2adefaec792d1d0fcf0f6d2b3ba2d0447bfcbdaa8",
+  "fingerprint": "1a4fc29b089220da0baf03a2adefaec792d1d0fcf0f6d2b3ba2d0447bfcbdaa8",
+  "tenant_id": "synthetic-commercial-tenant",
+  "mode": "SIMULATION",
+  "control_id": "MS.TEAMS.1.1v1",
+  "title": "Restrict external desktop control",
+  "service": "TEAMS",
+  "baseline_version": "1",
+  "severity": "MEDIUM",
+  "status": "FAIL",
+  "first_seen": "2026-09-19T02:30:40.062525+00:00",
+  "last_seen": "2026-09-19T02:30:40.073511+00:00",
+  "assessment_id": "simulation-reassessment-16a6ce1917ec",
+  "affected_resource": "Tenant configuration (aggregate)",
+  "resource_id": "tenant-configuration",
+  "evidence": [
+    {
+      "assessment_id": "simulation-detection-cb1efe584b49",
+      "control_id": "MS.TEAMS.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.062525+00:00",
+      "raw": {
+        "path": "evidence/98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605.json",
+        "sha256": "98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605"
+      },
+      "status": "FAIL"
+    },
+    {
+      "assessment_id": "simulation-repeat-5a22480dcc7b",
+      "control_id": "MS.TEAMS.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.066059+00:00",
+      "raw": {
+        "path": "evidence/8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e.json",
+        "sha256": "8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e"
+      },
+      "status": "FAIL"
+    },
+    {
+      "assessment_id": "simulation-403-3365e635e721",
+      "control_id": "MS.TEAMS.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.069323+00:00",
+      "raw": {
+        "path": "evidence/53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee.json",
+        "sha256": "53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee"
+      },
+      "status": "PERMISSION_DENIED"
+    },
+    {
+      "assessment_id": "simulation-recovered-ba956e259ed0",
+      "control_id": "MS.TEAMS.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.070631+00:00",
+      "raw": {
+        "path": "evidence/8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468.json",
+        "sha256": "8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468"
+      },
+      "status": "FAIL"
+    },
+    {
+      "assessment_id": "simulation-reassessment-16a6ce1917ec",
+      "control_id": "MS.TEAMS.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.073511+00:00",
+      "raw": {
+        "path": "evidence/018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b.json",
+        "sha256": "018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b"
+      },
+      "status": "FAIL"
+    }
+  ],
+  "expected_configuration": "External meeting participants SHOULD NOT be enabled to request control of shared desktops or windows.",
+  "observed_configuration": "SIMULATION: Global AllowExternalParticipantGiveRequestControl=true.",
+  "business_context": "Synthetic commercial collaboration tenant; tenant-wide scope. Live business context must be reviewed.",
+  "technical_impact": "External participants taking desktop control can act through a meeting host session.",
+  "owner": "Collaboration engineering",
+  "priority": "P2",
+  "priority_reason": "score=11; 2*impact(2) + privilege(2) + exposure(1) + scope(2) + relevance(2) - compensating(0); project rubric, not CISA severity",
+  "remediation": "Disable external participant control requests in all applicable meeting policies; test a pilot meeting.",
+  "rollback": "Restore the exact exported pre-change configuration under a separate approved change; reassess after rollback.",
+  "verification_method": "Fresh ScubaGear PASS plus independent configuration read; see verification contract.",
+  "confidence": "CONFIRMED",
+  "ticket_provider": "github-mock",
+  "ticket_id": "1",
+  "ticket_url": "",
+  "closure_status": "NEW",
+  "closure_evidence": {},
+  "plan": {}
+}

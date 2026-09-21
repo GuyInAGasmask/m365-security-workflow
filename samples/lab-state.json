@@ -1,0 +1,5 @@
+{
+  "mode": "SIMULATION",
+  "tenant_id": "synthetic-commercial-tenant",
+  "AllowEmailIntoChannel": true
+}

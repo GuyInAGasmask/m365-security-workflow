@@ -1,0 +1,53 @@
+{
+  "tenant_id": "synthetic-commercial-tenant",
+  "mode": "SIMULATION",
+  "assessment_time": "2026-09-19T09:00:00+00:00",
+  "licenses": [
+    "ASSUMED M365 E5-equivalent; no actual subscription"
+  ],
+  "enabled_services": [
+    "aad",
+    "exo",
+    "teams",
+    "sharepoint"
+  ],
+  "scubagear_version": "1.8.0",
+  "baseline_version": "1",
+  "authentication_method": "None: synthetic fixtures",
+  "available_permissions": [],
+  "unavailable_permissions": [
+    "All live Microsoft 365 roles and API permissions"
+  ],
+  "excluded_services": [
+    "defender",
+    "powerplatform"
+  ],
+  "api_limitations": [
+    "No live API calls; injected responses only"
+  ],
+  "licensing_limitations": [
+    "No tenant or licenses verified"
+  ],
+  "assessment_limitations": [
+    "Synthetic assessment modeled after official JSON; ScubaGear was not run",
+    "Control IDs contain per-control revisions; Raw baseline_version 1 is a legacy bundle marker",
+    "Aggregate tenant-level findings; no inferred per-resource parsing from HTML"
+  ],
+  "scope": [
+    "MS.AAD.1.1v1",
+    "MS.AAD.3.6v1",
+    "MS.AAD.5.1v1",
+    "MS.EXO.5.1v1",
+    "MS.EXO.13.1v1",
+    "MS.EXO.7.1v1",
+    "MS.TEAMS.4.1v1",
+    "MS.TEAMS.1.1v1",
+    "MS.TEAMS.1.2v2",
+    "MS.SHAREPOINT.1.1v1",
+    "MS.SHAREPOINT.1.2v1",
+    "MS.SHAREPOINT.2.2v1"
+  ],
+  "authorized": false,
+  "cloud": "commercial",
+  "service_errors": {}
+}

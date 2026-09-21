@@ -1,0 +1,50 @@
+{
+  "mode": "SIMULATION",
+  "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+  "control_id": "MS.TEAMS.4.1v1",
+  "initial_assessment": "simulation-detection-cb1efe584b49",
+  "repeat_assessment": "simulation-repeat-5a22480dcc7b",
+  "failure_assessment": "simulation-403-3365e635e721",
+  "final_assessment": "simulation-reassessment-16a6ce1917ec",
+  "findings_first": 7,
+  "findings_after_repeat": 7,
+  "tickets_created_first": 7,
+  "tickets_created_repeat": 0,
+  "failure": {
+    "http_status": 403,
+    "complete": false,
+    "target_status": "PERMISSION_DENIED",
+    "target_workflow": "TRIAGED"
+  },
+  "dry_run": {
+    "result": "DRY_RUN",
+    "property": "AllowEmailIntoChannel",
+    "before": true,
+    "after": false,
+    "mode": "SIMULATION"
+  },
+  "execution": {
+    "result": "EXECUTED",
+    "mode": "SIMULATION",
+    "verification": "NOT_PERFORMED"
+  },
+  "final_state": "CLOSED",
+  "lifecycle": [
+    "DETECTED",
+    "TRIAGED",
+    "TICKET_CREATED",
+    "REASSESSED",
+    "TICKET_UPDATED",
+    "REASSESSED",
+    "REASSESSED",
+    "REMEDIATION_PROPOSED",
+    "REMEDIATION_APPROVED",
+    "DRY_RUN",
+    "REMEDIATION_IN_PROGRESS",
+    "REMEDIATION_EXECUTED",
+    "REASSESSED",
+    "VERIFIED",
+    "CLOSED",
+    "TICKET_UPDATED"
+  ]
+}

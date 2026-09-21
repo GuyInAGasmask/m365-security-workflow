@@ -1,0 +1,1279 @@
+[
+  {
+    "sequence": 1,
+    "action": "DETECTED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-detection-cb1efe584b49",
+    "evidence_reference": {
+      "assessment_id": "simulation-detection-cb1efe584b49",
+      "control_id": "MS.AAD.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.062525+00:00",
+      "raw": {
+        "path": "evidence/98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605.json",
+        "sha256": "98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "80b1bb7058bba06444d27ea0087e8e7ceece4cc6feb7b2a7769fe1ed128f7f38",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.063220+00:00",
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "2b16b74ed8a517c536207cc203cf0710f79016a80666d9e225cab93e4092dd56"
+  },
+  {
+    "sequence": 2,
+    "action": "DETECTED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-detection-cb1efe584b49",
+    "evidence_reference": {
+      "assessment_id": "simulation-detection-cb1efe584b49",
+      "control_id": "MS.AAD.3.6v1",
+      "observed_at": "2026-09-19T02:30:40.062525+00:00",
+      "raw": {
+        "path": "evidence/98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605.json",
+        "sha256": "98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "45e96348b27d88b45ce933364962bf3c631985bfce7303ec40184e0dc77b8a7b",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.063319+00:00",
+    "previous_hash": "2b16b74ed8a517c536207cc203cf0710f79016a80666d9e225cab93e4092dd56",
+    "hash": "c56f6c271dfb8d77cb63ca4e34270a05ab92843437468e72e0875e0d9a67de19"
+  },
+  {
+    "sequence": 3,
+    "action": "DETECTED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-detection-cb1efe584b49",
+    "evidence_reference": {
+      "assessment_id": "simulation-detection-cb1efe584b49",
+      "control_id": "MS.EXO.5.1v1",
+      "observed_at": "2026-09-19T02:30:40.062525+00:00",
+      "raw": {
+        "path": "evidence/98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605.json",
+        "sha256": "98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "dd87119d792c2c3392795223beeba793023a408a2ffd437924567e8404810a46",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.063387+00:00",
+    "previous_hash": "c56f6c271dfb8d77cb63ca4e34270a05ab92843437468e72e0875e0d9a67de19",
+    "hash": "95650926f0799a1ec598c7f349e3f98118ab900d3d92e3bdde670361b14d0a2a"
+  },
+  {
+    "sequence": 4,
+    "action": "DETECTED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-detection-cb1efe584b49",
+    "evidence_reference": {
+      "assessment_id": "simulation-detection-cb1efe584b49",
+      "control_id": "MS.EXO.7.1v1",
+      "observed_at": "2026-09-19T02:30:40.062525+00:00",
+      "raw": {
+        "path": "evidence/98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605.json",
+        "sha256": "98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "bf7115208eea67e3a475b101bb8e58cb9158ebabb6b0ff310deebf3e86087bf0",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.063444+00:00",
+    "previous_hash": "95650926f0799a1ec598c7f349e3f98118ab900d3d92e3bdde670361b14d0a2a",
+    "hash": "6fae5be878e4cfca6819c389cea995459c2670c6152d021faf9d340bc30ea275"
+  },
+  {
+    "sequence": 5,
+    "action": "DETECTED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-detection-cb1efe584b49",
+    "evidence_reference": {
+      "assessment_id": "simulation-detection-cb1efe584b49",
+      "control_id": "MS.TEAMS.4.1v1",
+      "observed_at": "2026-09-19T02:30:40.062525+00:00",
+      "raw": {
+        "path": "evidence/98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605.json",
+        "sha256": "98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.063520+00:00",
+    "previous_hash": "6fae5be878e4cfca6819c389cea995459c2670c6152d021faf9d340bc30ea275",
+    "hash": "230ca62aab1845e51b1a6b06055cf1d0bd083b70ba49a184e869f2d1a0f2d33a"
+  },
+  {
+    "sequence": 6,
+    "action": "DETECTED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-detection-cb1efe584b49",
+    "evidence_reference": {
+      "assessment_id": "simulation-detection-cb1efe584b49",
+      "control_id": "MS.TEAMS.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.062525+00:00",
+      "raw": {
+        "path": "evidence/98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605.json",
+        "sha256": "98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "1a4fc29b089220da0baf03a2adefaec792d1d0fcf0f6d2b3ba2d0447bfcbdaa8",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.063621+00:00",
+    "previous_hash": "230ca62aab1845e51b1a6b06055cf1d0bd083b70ba49a184e869f2d1a0f2d33a",
+    "hash": "2b01b05f86c7e8ca9d8f188c77d63db90c145308d32d6919a9fceade5aceafdd"
+  },
+  {
+    "sequence": 7,
+    "action": "DETECTED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-detection-cb1efe584b49",
+    "evidence_reference": {
+      "assessment_id": "simulation-detection-cb1efe584b49",
+      "control_id": "MS.SHAREPOINT.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.062525+00:00",
+      "raw": {
+        "path": "evidence/98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605.json",
+        "sha256": "98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "57fb2522fa3788a3acd5fd802c074535dbc58925fad96d8686a95d0c74ee7c39",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.063676+00:00",
+    "previous_hash": "2b01b05f86c7e8ca9d8f188c77d63db90c145308d32d6919a9fceade5aceafdd",
+    "hash": "306753945b3c85521e9d6468f797178254b9de8ee12a1d9f6888719d214025b1"
+  },
+  {
+    "sequence": 8,
+    "action": "ASSESSMENT_IMPORTED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-detection-cb1efe584b49",
+    "evidence_reference": {
+      "path": "evidence/98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605.json",
+      "sha256": "98f53889d7bb5de6fde594389bee16f752c80cde4ddf8457dd62b3dc006b3605"
+    },
+    "finding_id": "",
+    "result": "COMPLETE",
+    "timestamp": "2026-09-19T02:30:40.063700+00:00",
+    "previous_hash": "306753945b3c85521e9d6468f797178254b9de8ee12a1d9f6888719d214025b1",
+    "hash": "5f6ad3cfadbcc87fb71cb0eb5e115f206fb4a8364f4eb88355791dd924e8005d"
+  },
+  {
+    "sequence": 9,
+    "action": "TRIAGED",
+    "actor": "lab-triager",
+    "assessment_id": "simulation-detection-cb1efe584b49",
+    "evidence_reference": {},
+    "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "result": "OK",
+    "timestamp": "2026-09-19T02:30:40.064022+00:00",
+    "previous_hash": "5f6ad3cfadbcc87fb71cb0eb5e115f206fb4a8364f4eb88355791dd924e8005d",
+    "hash": "1df003364e71ed10e0a8389ed3b080535f2212241c12d39f680e8152484d2d6b"
+  },
+  {
+    "sequence": 10,
+    "action": "TICKET_CREATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-detection-cb1efe584b49",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "1"
+    },
+    "finding_id": "1a4fc29b089220da0baf03a2adefaec792d1d0fcf0f6d2b3ba2d0447bfcbdaa8",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.064537+00:00",
+    "previous_hash": "1df003364e71ed10e0a8389ed3b080535f2212241c12d39f680e8152484d2d6b",
+    "hash": "330e8717e0b8409060f88f5d528202c153415ee5a443ca6ddc75a05e98a87f44"
+  },
+  {
+    "sequence": 11,
+    "action": "TICKET_CREATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-detection-cb1efe584b49",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "2"
+    },
+    "finding_id": "45e96348b27d88b45ce933364962bf3c631985bfce7303ec40184e0dc77b8a7b",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.064760+00:00",
+    "previous_hash": "330e8717e0b8409060f88f5d528202c153415ee5a443ca6ddc75a05e98a87f44",
+    "hash": "d75e837762201f4192f72372869fdd73bf2dc24cb26484d179747a0d8b909054"
+  },
+  {
+    "sequence": 12,
+    "action": "TICKET_CREATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-detection-cb1efe584b49",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "3"
+    },
+    "finding_id": "57fb2522fa3788a3acd5fd802c074535dbc58925fad96d8686a95d0c74ee7c39",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.064976+00:00",
+    "previous_hash": "d75e837762201f4192f72372869fdd73bf2dc24cb26484d179747a0d8b909054",
+    "hash": "c6c04c13fffd003f95bc915012f786225f83be6cbac629f6752c7f4ec1247822"
+  },
+  {
+    "sequence": 13,
+    "action": "TICKET_CREATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-detection-cb1efe584b49",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "4"
+    },
+    "finding_id": "80b1bb7058bba06444d27ea0087e8e7ceece4cc6feb7b2a7769fe1ed128f7f38",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.065174+00:00",
+    "previous_hash": "c6c04c13fffd003f95bc915012f786225f83be6cbac629f6752c7f4ec1247822",
+    "hash": "9226e2b285bbda1d3dd0a1f602074ae9156b34369f790db593b403fd8bcd667a"
+  },
+  {
+    "sequence": 14,
+    "action": "TICKET_CREATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-detection-cb1efe584b49",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "5"
+    },
+    "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.065387+00:00",
+    "previous_hash": "9226e2b285bbda1d3dd0a1f602074ae9156b34369f790db593b403fd8bcd667a",
+    "hash": "82e8135eb12db096d3560542e9fba911925ba8387e86c43d2565f4f3101e459e"
+  },
+  {
+    "sequence": 15,
+    "action": "TICKET_CREATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-detection-cb1efe584b49",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "6"
+    },
+    "finding_id": "bf7115208eea67e3a475b101bb8e58cb9158ebabb6b0ff310deebf3e86087bf0",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.065603+00:00",
+    "previous_hash": "82e8135eb12db096d3560542e9fba911925ba8387e86c43d2565f4f3101e459e",
+    "hash": "abe320b1469c6ac70fd8c6217704e9c1abd9f0d2979810db359747f09dbd7ac5"
+  },
+  {
+    "sequence": 16,
+    "action": "TICKET_CREATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-detection-cb1efe584b49",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "7"
+    },
+    "finding_id": "dd87119d792c2c3392795223beeba793023a408a2ffd437924567e8404810a46",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.065905+00:00",
+    "previous_hash": "abe320b1469c6ac70fd8c6217704e9c1abd9f0d2979810db359747f09dbd7ac5",
+    "hash": "fa9fef1506113f04bb5afc57e7418a62d964cebeb23abfc0a46ba897a8059f53"
+  },
+  {
+    "sequence": 17,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-repeat-5a22480dcc7b",
+    "evidence_reference": {
+      "assessment_id": "simulation-repeat-5a22480dcc7b",
+      "control_id": "MS.AAD.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.066059+00:00",
+      "raw": {
+        "path": "evidence/8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e.json",
+        "sha256": "8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "80b1bb7058bba06444d27ea0087e8e7ceece4cc6feb7b2a7769fe1ed128f7f38",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.066739+00:00",
+    "previous_hash": "fa9fef1506113f04bb5afc57e7418a62d964cebeb23abfc0a46ba897a8059f53",
+    "hash": "dd46122cab35413fdc5a31ec6651c91dd00d1fd44705fad920db4920e4123a7c"
+  },
+  {
+    "sequence": 18,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-repeat-5a22480dcc7b",
+    "evidence_reference": {
+      "assessment_id": "simulation-repeat-5a22480dcc7b",
+      "control_id": "MS.AAD.3.6v1",
+      "observed_at": "2026-09-19T02:30:40.066059+00:00",
+      "raw": {
+        "path": "evidence/8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e.json",
+        "sha256": "8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "45e96348b27d88b45ce933364962bf3c631985bfce7303ec40184e0dc77b8a7b",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.066820+00:00",
+    "previous_hash": "dd46122cab35413fdc5a31ec6651c91dd00d1fd44705fad920db4920e4123a7c",
+    "hash": "2343357b8691ab0298550fb874d70e84c8a979e1bf1f0964090d08f3561cadc0"
+  },
+  {
+    "sequence": 19,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-repeat-5a22480dcc7b",
+    "evidence_reference": {
+      "assessment_id": "simulation-repeat-5a22480dcc7b",
+      "control_id": "MS.EXO.5.1v1",
+      "observed_at": "2026-09-19T02:30:40.066059+00:00",
+      "raw": {
+        "path": "evidence/8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e.json",
+        "sha256": "8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "dd87119d792c2c3392795223beeba793023a408a2ffd437924567e8404810a46",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.066895+00:00",
+    "previous_hash": "2343357b8691ab0298550fb874d70e84c8a979e1bf1f0964090d08f3561cadc0",
+    "hash": "d7512cd2beb9de7432733f9fe32c4d292323bc16075f5c4602330256308dce34"
+  },
+  {
+    "sequence": 20,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-repeat-5a22480dcc7b",
+    "evidence_reference": {
+      "assessment_id": "simulation-repeat-5a22480dcc7b",
+      "control_id": "MS.EXO.7.1v1",
+      "observed_at": "2026-09-19T02:30:40.066059+00:00",
+      "raw": {
+        "path": "evidence/8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e.json",
+        "sha256": "8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "bf7115208eea67e3a475b101bb8e58cb9158ebabb6b0ff310deebf3e86087bf0",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.066964+00:00",
+    "previous_hash": "d7512cd2beb9de7432733f9fe32c4d292323bc16075f5c4602330256308dce34",
+    "hash": "0be6a9538c9747558e2b85c35b99b0a0e61e65d762b15c0a0d1a675327c4cc0b"
+  },
+  {
+    "sequence": 21,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-repeat-5a22480dcc7b",
+    "evidence_reference": {
+      "assessment_id": "simulation-repeat-5a22480dcc7b",
+      "control_id": "MS.TEAMS.4.1v1",
+      "observed_at": "2026-09-19T02:30:40.066059+00:00",
+      "raw": {
+        "path": "evidence/8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e.json",
+        "sha256": "8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.067029+00:00",
+    "previous_hash": "0be6a9538c9747558e2b85c35b99b0a0e61e65d762b15c0a0d1a675327c4cc0b",
+    "hash": "7f3fab850204d3cba715f1e2918f66895b711a41d84fe973c7093b798318373d"
+  },
+  {
+    "sequence": 22,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-repeat-5a22480dcc7b",
+    "evidence_reference": {
+      "assessment_id": "simulation-repeat-5a22480dcc7b",
+      "control_id": "MS.TEAMS.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.066059+00:00",
+      "raw": {
+        "path": "evidence/8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e.json",
+        "sha256": "8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "1a4fc29b089220da0baf03a2adefaec792d1d0fcf0f6d2b3ba2d0447bfcbdaa8",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.067092+00:00",
+    "previous_hash": "7f3fab850204d3cba715f1e2918f66895b711a41d84fe973c7093b798318373d",
+    "hash": "ae1ccdfdc84626d0d0e746464f4716936b54d37fcaa700b9fd0ec844f1ae6493"
+  },
+  {
+    "sequence": 23,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-repeat-5a22480dcc7b",
+    "evidence_reference": {
+      "assessment_id": "simulation-repeat-5a22480dcc7b",
+      "control_id": "MS.SHAREPOINT.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.066059+00:00",
+      "raw": {
+        "path": "evidence/8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e.json",
+        "sha256": "8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "57fb2522fa3788a3acd5fd802c074535dbc58925fad96d8686a95d0c74ee7c39",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.067158+00:00",
+    "previous_hash": "ae1ccdfdc84626d0d0e746464f4716936b54d37fcaa700b9fd0ec844f1ae6493",
+    "hash": "6ff9e6cefed7d88f1beb1fa63f75181209f92628643a986b34a4edc400b606eb"
+  },
+  {
+    "sequence": 24,
+    "action": "ASSESSMENT_IMPORTED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-repeat-5a22480dcc7b",
+    "evidence_reference": {
+      "path": "evidence/8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e.json",
+      "sha256": "8d0334f0ea1d2da6ce3d118f5c939dd7ef4531f8b193a9cd54a176b083a3454e"
+    },
+    "finding_id": "",
+    "result": "COMPLETE",
+    "timestamp": "2026-09-19T02:30:40.067181+00:00",
+    "previous_hash": "6ff9e6cefed7d88f1beb1fa63f75181209f92628643a986b34a4edc400b606eb",
+    "hash": "693338e6be7e2f3edf18b1f3e91a4c8d3f9c0150663ad45c7bb264d78c7109cd"
+  },
+  {
+    "sequence": 25,
+    "action": "TICKET_UPDATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-repeat-5a22480dcc7b",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "1"
+    },
+    "finding_id": "1a4fc29b089220da0baf03a2adefaec792d1d0fcf0f6d2b3ba2d0447bfcbdaa8",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.067627+00:00",
+    "previous_hash": "693338e6be7e2f3edf18b1f3e91a4c8d3f9c0150663ad45c7bb264d78c7109cd",
+    "hash": "3d912532aaea6bafac5a95e9543d20085292847102d0f726126f0973025130c5"
+  },
+  {
+    "sequence": 26,
+    "action": "TICKET_UPDATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-repeat-5a22480dcc7b",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "2"
+    },
+    "finding_id": "45e96348b27d88b45ce933364962bf3c631985bfce7303ec40184e0dc77b8a7b",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.067894+00:00",
+    "previous_hash": "3d912532aaea6bafac5a95e9543d20085292847102d0f726126f0973025130c5",
+    "hash": "a546c9df51892f0860ce3d13c4a4cf3bf45a22782ff00558edb80e78626a6a54"
+  },
+  {
+    "sequence": 27,
+    "action": "TICKET_UPDATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-repeat-5a22480dcc7b",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "3"
+    },
+    "finding_id": "57fb2522fa3788a3acd5fd802c074535dbc58925fad96d8686a95d0c74ee7c39",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.068135+00:00",
+    "previous_hash": "a546c9df51892f0860ce3d13c4a4cf3bf45a22782ff00558edb80e78626a6a54",
+    "hash": "ddf2d4a1d6b2b71c955d4c93b1cb4174a58355782214a17d7f388f5ce8d455b3"
+  },
+  {
+    "sequence": 28,
+    "action": "TICKET_UPDATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-repeat-5a22480dcc7b",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "4"
+    },
+    "finding_id": "80b1bb7058bba06444d27ea0087e8e7ceece4cc6feb7b2a7769fe1ed128f7f38",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.068351+00:00",
+    "previous_hash": "ddf2d4a1d6b2b71c955d4c93b1cb4174a58355782214a17d7f388f5ce8d455b3",
+    "hash": "a8856904bf3f1f71af1ba907726339078e49e24d3b21fc561a5afeab9fa55489"
+  },
+  {
+    "sequence": 29,
+    "action": "TICKET_UPDATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-repeat-5a22480dcc7b",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "5"
+    },
+    "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.068614+00:00",
+    "previous_hash": "a8856904bf3f1f71af1ba907726339078e49e24d3b21fc561a5afeab9fa55489",
+    "hash": "94291ed51e90964139a5ba14c2ee75b9f2b967aaed25fa247b1ec4deebbc6ca9"
+  },
+  {
+    "sequence": 30,
+    "action": "TICKET_UPDATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-repeat-5a22480dcc7b",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "6"
+    },
+    "finding_id": "bf7115208eea67e3a475b101bb8e58cb9158ebabb6b0ff310deebf3e86087bf0",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.068834+00:00",
+    "previous_hash": "94291ed51e90964139a5ba14c2ee75b9f2b967aaed25fa247b1ec4deebbc6ca9",
+    "hash": "eb47ad0cda43bb0b42a0b8a25e8bb8fd08536756ecba9103b9a15511cd271e79"
+  },
+  {
+    "sequence": 31,
+    "action": "TICKET_UPDATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-repeat-5a22480dcc7b",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "7"
+    },
+    "finding_id": "dd87119d792c2c3392795223beeba793023a408a2ffd437924567e8404810a46",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.069040+00:00",
+    "previous_hash": "eb47ad0cda43bb0b42a0b8a25e8bb8fd08536756ecba9103b9a15511cd271e79",
+    "hash": "2aeff7872299be77f8d785c0d258745837e258e9cd0595c1fe0477ca6a009dd0"
+  },
+  {
+    "sequence": 32,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-403-3365e635e721",
+    "evidence_reference": {
+      "assessment_id": "simulation-403-3365e635e721",
+      "control_id": "MS.AAD.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.069323+00:00",
+      "raw": {
+        "path": "evidence/53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee.json",
+        "sha256": "53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "80b1bb7058bba06444d27ea0087e8e7ceece4cc6feb7b2a7769fe1ed128f7f38",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.069919+00:00",
+    "previous_hash": "2aeff7872299be77f8d785c0d258745837e258e9cd0595c1fe0477ca6a009dd0",
+    "hash": "945ccb2b9d908a6f8a8fc8118e0abc3d98c61d532032029c3fa3691720158fef"
+  },
+  {
+    "sequence": 33,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-403-3365e635e721",
+    "evidence_reference": {
+      "assessment_id": "simulation-403-3365e635e721",
+      "control_id": "MS.AAD.3.6v1",
+      "observed_at": "2026-09-19T02:30:40.069323+00:00",
+      "raw": {
+        "path": "evidence/53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee.json",
+        "sha256": "53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "45e96348b27d88b45ce933364962bf3c631985bfce7303ec40184e0dc77b8a7b",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.070005+00:00",
+    "previous_hash": "945ccb2b9d908a6f8a8fc8118e0abc3d98c61d532032029c3fa3691720158fef",
+    "hash": "0249fbc357ee920a390621241aff662e09f975323c5a21bd95207b11485ebbc3"
+  },
+  {
+    "sequence": 34,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-403-3365e635e721",
+    "evidence_reference": {
+      "assessment_id": "simulation-403-3365e635e721",
+      "control_id": "MS.EXO.5.1v1",
+      "observed_at": "2026-09-19T02:30:40.069323+00:00",
+      "raw": {
+        "path": "evidence/53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee.json",
+        "sha256": "53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "dd87119d792c2c3392795223beeba793023a408a2ffd437924567e8404810a46",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.070082+00:00",
+    "previous_hash": "0249fbc357ee920a390621241aff662e09f975323c5a21bd95207b11485ebbc3",
+    "hash": "21447ba62f6ca742b12259a50cd556dc2857f5a3dd1227a2db122ab7280146fe"
+  },
+  {
+    "sequence": 35,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-403-3365e635e721",
+    "evidence_reference": {
+      "assessment_id": "simulation-403-3365e635e721",
+      "control_id": "MS.EXO.7.1v1",
+      "observed_at": "2026-09-19T02:30:40.069323+00:00",
+      "raw": {
+        "path": "evidence/53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee.json",
+        "sha256": "53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "bf7115208eea67e3a475b101bb8e58cb9158ebabb6b0ff310deebf3e86087bf0",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.070157+00:00",
+    "previous_hash": "21447ba62f6ca742b12259a50cd556dc2857f5a3dd1227a2db122ab7280146fe",
+    "hash": "54b06b226b834623a14e66c49f4a454614e31f9f3bde034a4697de6b4e81353f"
+  },
+  {
+    "sequence": 36,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-403-3365e635e721",
+    "evidence_reference": {
+      "assessment_id": "simulation-403-3365e635e721",
+      "control_id": "MS.TEAMS.4.1v1",
+      "observed_at": "2026-09-19T02:30:40.069323+00:00",
+      "raw": {
+        "path": "evidence/53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee.json",
+        "sha256": "53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee"
+      },
+      "status": "PERMISSION_DENIED"
+    },
+    "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "result": "PERMISSION_DENIED",
+    "timestamp": "2026-09-19T02:30:40.070225+00:00",
+    "previous_hash": "54b06b226b834623a14e66c49f4a454614e31f9f3bde034a4697de6b4e81353f",
+    "hash": "34b76d8e1585a4d0af17f2defd97e6cba377ec54a21d8264d6da29972dd1ed74"
+  },
+  {
+    "sequence": 37,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-403-3365e635e721",
+    "evidence_reference": {
+      "assessment_id": "simulation-403-3365e635e721",
+      "control_id": "MS.TEAMS.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.069323+00:00",
+      "raw": {
+        "path": "evidence/53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee.json",
+        "sha256": "53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee"
+      },
+      "status": "PERMISSION_DENIED"
+    },
+    "finding_id": "1a4fc29b089220da0baf03a2adefaec792d1d0fcf0f6d2b3ba2d0447bfcbdaa8",
+    "result": "PERMISSION_DENIED",
+    "timestamp": "2026-09-19T02:30:40.070294+00:00",
+    "previous_hash": "34b76d8e1585a4d0af17f2defd97e6cba377ec54a21d8264d6da29972dd1ed74",
+    "hash": "d362f32048f80d9ebd31ee7fe69d0dd6c44913b695216a8c1906bc5feb159af4"
+  },
+  {
+    "sequence": 38,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-403-3365e635e721",
+    "evidence_reference": {
+      "assessment_id": "simulation-403-3365e635e721",
+      "control_id": "MS.SHAREPOINT.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.069323+00:00",
+      "raw": {
+        "path": "evidence/53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee.json",
+        "sha256": "53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "57fb2522fa3788a3acd5fd802c074535dbc58925fad96d8686a95d0c74ee7c39",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.070369+00:00",
+    "previous_hash": "d362f32048f80d9ebd31ee7fe69d0dd6c44913b695216a8c1906bc5feb159af4",
+    "hash": "b2793dd3884b90fa01e1e9694407f84ca897f57007de4540a2df0039f6049eb0"
+  },
+  {
+    "sequence": 39,
+    "action": "ASSESSMENT_IMPORTED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-403-3365e635e721",
+    "evidence_reference": {
+      "path": "evidence/53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee.json",
+      "sha256": "53c6543ba3588d3bb0ef40f553920bd979deb84ee676f9ebb027c7072c7f30ee"
+    },
+    "finding_id": "",
+    "result": "INCOMPLETE",
+    "timestamp": "2026-09-19T02:30:40.070392+00:00",
+    "previous_hash": "b2793dd3884b90fa01e1e9694407f84ca897f57007de4540a2df0039f6049eb0",
+    "hash": "49f4902f739b076bff13cfb78a59b859adb832832807ff062cbcfc5eed12f6fa"
+  },
+  {
+    "sequence": 40,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-recovered-ba956e259ed0",
+    "evidence_reference": {
+      "assessment_id": "simulation-recovered-ba956e259ed0",
+      "control_id": "MS.AAD.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.070631+00:00",
+      "raw": {
+        "path": "evidence/8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468.json",
+        "sha256": "8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "80b1bb7058bba06444d27ea0087e8e7ceece4cc6feb7b2a7769fe1ed128f7f38",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.071201+00:00",
+    "previous_hash": "49f4902f739b076bff13cfb78a59b859adb832832807ff062cbcfc5eed12f6fa",
+    "hash": "2dbf7a16352b7bec14cd6483383f5c3ecd935a897a222876841514f118a25982"
+  },
+  {
+    "sequence": 41,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-recovered-ba956e259ed0",
+    "evidence_reference": {
+      "assessment_id": "simulation-recovered-ba956e259ed0",
+      "control_id": "MS.AAD.3.6v1",
+      "observed_at": "2026-09-19T02:30:40.070631+00:00",
+      "raw": {
+        "path": "evidence/8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468.json",
+        "sha256": "8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "45e96348b27d88b45ce933364962bf3c631985bfce7303ec40184e0dc77b8a7b",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.071287+00:00",
+    "previous_hash": "2dbf7a16352b7bec14cd6483383f5c3ecd935a897a222876841514f118a25982",
+    "hash": "39d774569385df9cf95fc7b3f984a75df0eb3b575ff8048bb7c0d94e787de146"
+  },
+  {
+    "sequence": 42,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-recovered-ba956e259ed0",
+    "evidence_reference": {
+      "assessment_id": "simulation-recovered-ba956e259ed0",
+      "control_id": "MS.EXO.5.1v1",
+      "observed_at": "2026-09-19T02:30:40.070631+00:00",
+      "raw": {
+        "path": "evidence/8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468.json",
+        "sha256": "8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "dd87119d792c2c3392795223beeba793023a408a2ffd437924567e8404810a46",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.071367+00:00",
+    "previous_hash": "39d774569385df9cf95fc7b3f984a75df0eb3b575ff8048bb7c0d94e787de146",
+    "hash": "9533d0479ac7361bd8566b8b6d85963adf6a25de950a9dd80d1f5dddcc0f9a3f"
+  },
+  {
+    "sequence": 43,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-recovered-ba956e259ed0",
+    "evidence_reference": {
+      "assessment_id": "simulation-recovered-ba956e259ed0",
+      "control_id": "MS.EXO.7.1v1",
+      "observed_at": "2026-09-19T02:30:40.070631+00:00",
+      "raw": {
+        "path": "evidence/8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468.json",
+        "sha256": "8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "bf7115208eea67e3a475b101bb8e58cb9158ebabb6b0ff310deebf3e86087bf0",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.071452+00:00",
+    "previous_hash": "9533d0479ac7361bd8566b8b6d85963adf6a25de950a9dd80d1f5dddcc0f9a3f",
+    "hash": "7644cee618d98cf2661e76258474bacea5742ca78ccee38d76f904d499043c66"
+  },
+  {
+    "sequence": 44,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-recovered-ba956e259ed0",
+    "evidence_reference": {
+      "assessment_id": "simulation-recovered-ba956e259ed0",
+      "control_id": "MS.TEAMS.4.1v1",
+      "observed_at": "2026-09-19T02:30:40.070631+00:00",
+      "raw": {
+        "path": "evidence/8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468.json",
+        "sha256": "8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.071554+00:00",
+    "previous_hash": "7644cee618d98cf2661e76258474bacea5742ca78ccee38d76f904d499043c66",
+    "hash": "cd50856cfeaa413fb3d8d241305b91cde7f649b2d9942fb6b4821b06910da261"
+  },
+  {
+    "sequence": 45,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-recovered-ba956e259ed0",
+    "evidence_reference": {
+      "assessment_id": "simulation-recovered-ba956e259ed0",
+      "control_id": "MS.TEAMS.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.070631+00:00",
+      "raw": {
+        "path": "evidence/8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468.json",
+        "sha256": "8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "1a4fc29b089220da0baf03a2adefaec792d1d0fcf0f6d2b3ba2d0447bfcbdaa8",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.071629+00:00",
+    "previous_hash": "cd50856cfeaa413fb3d8d241305b91cde7f649b2d9942fb6b4821b06910da261",
+    "hash": "b2fddf866d50e1a2c5d861ee1791ae9490205fc443fd031915f57a61c45234a1"
+  },
+  {
+    "sequence": 46,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-recovered-ba956e259ed0",
+    "evidence_reference": {
+      "assessment_id": "simulation-recovered-ba956e259ed0",
+      "control_id": "MS.SHAREPOINT.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.070631+00:00",
+      "raw": {
+        "path": "evidence/8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468.json",
+        "sha256": "8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "57fb2522fa3788a3acd5fd802c074535dbc58925fad96d8686a95d0c74ee7c39",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.071707+00:00",
+    "previous_hash": "b2fddf866d50e1a2c5d861ee1791ae9490205fc443fd031915f57a61c45234a1",
+    "hash": "427873c3cf1c61f7f870ff2f93ca1e81852968c8699bf3a6020c4bbc6719c600"
+  },
+  {
+    "sequence": 47,
+    "action": "ASSESSMENT_IMPORTED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-recovered-ba956e259ed0",
+    "evidence_reference": {
+      "path": "evidence/8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468.json",
+      "sha256": "8bc310db389b0cdb03fbdbcb10d7958a5d60171585387085fe471fedc577b468"
+    },
+    "finding_id": "",
+    "result": "COMPLETE",
+    "timestamp": "2026-09-19T02:30:40.071730+00:00",
+    "previous_hash": "427873c3cf1c61f7f870ff2f93ca1e81852968c8699bf3a6020c4bbc6719c600",
+    "hash": "ad5b202f46d47184b4029cf22e391c633ed9ecf4a1dfc2251b7a49a1883e1500"
+  },
+  {
+    "sequence": 48,
+    "action": "REMEDIATION_PROPOSED",
+    "actor": "lab-engineer",
+    "assessment_id": "simulation-recovered-ba956e259ed0",
+    "evidence_reference": {
+      "path": "evidence/dcaf55990c74e9362a5a42e0b7648671bb9f6d4b703ad102a65e1cb23eb79108.json",
+      "sha256": "dcaf55990c74e9362a5a42e0b7648671bb9f6d4b703ad102a65e1cb23eb79108"
+    },
+    "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "result": "OK",
+    "timestamp": "2026-09-19T02:30:40.072289+00:00",
+    "previous_hash": "ad5b202f46d47184b4029cf22e391c633ed9ecf4a1dfc2251b7a49a1883e1500",
+    "hash": "eb36e07b752abf6221cea50c2565ad5c1c65f721a87da87dfe2370ed12a35bf8"
+  },
+  {
+    "sequence": 49,
+    "action": "REMEDIATION_APPROVED",
+    "actor": "lab-change-approver",
+    "assessment_id": "simulation-recovered-ba956e259ed0",
+    "evidence_reference": {
+      "plan_hash": "d2090d805ad724b37ef0603d9943b45e3e56e3e051e5dc7ecc35b55204e0631e"
+    },
+    "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "result": "OK",
+    "timestamp": "2026-09-19T02:30:40.072443+00:00",
+    "previous_hash": "eb36e07b752abf6221cea50c2565ad5c1c65f721a87da87dfe2370ed12a35bf8",
+    "hash": "e78b44c487b40d93b8de3621ac8701d94186a8f4d9f4c4866c59855e37e5879d"
+  },
+  {
+    "sequence": 50,
+    "action": "DRY_RUN",
+    "actor": "lab-executor",
+    "assessment_id": "simulation-recovered-ba956e259ed0",
+    "evidence_reference": {
+      "plan_hash": "d2090d805ad724b37ef0603d9943b45e3e56e3e051e5dc7ecc35b55204e0631e"
+    },
+    "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "result": "OK",
+    "timestamp": "2026-09-19T02:30:40.072712+00:00",
+    "previous_hash": "e78b44c487b40d93b8de3621ac8701d94186a8f4d9f4c4866c59855e37e5879d",
+    "hash": "d8dd59cb0fee25766752084f25acf25f3aa5e4ef279e6bfbee0f28124180fff0"
+  },
+  {
+    "sequence": 51,
+    "action": "REMEDIATION_IN_PROGRESS",
+    "actor": "lab-executor",
+    "assessment_id": "simulation-recovered-ba956e259ed0",
+    "evidence_reference": {
+      "plan_hash": "d2090d805ad724b37ef0603d9943b45e3e56e3e051e5dc7ecc35b55204e0631e"
+    },
+    "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "result": "OK",
+    "timestamp": "2026-09-19T02:30:40.072903+00:00",
+    "previous_hash": "d8dd59cb0fee25766752084f25acf25f3aa5e4ef279e6bfbee0f28124180fff0",
+    "hash": "10713761b82d75a748fd7d54a5cf2a97381437f5ffc2d86b69eb46c07e9a3efe"
+  },
+  {
+    "sequence": 52,
+    "action": "REMEDIATION_EXECUTED",
+    "actor": "lab-executor",
+    "assessment_id": "simulation-recovered-ba956e259ed0",
+    "evidence_reference": {
+      "path": "evidence/676768ce2c814a0b9ebe2588b52d836eb06747414925d80a7d9a9e168781f6da.json",
+      "sha256": "676768ce2c814a0b9ebe2588b52d836eb06747414925d80a7d9a9e168781f6da"
+    },
+    "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "result": "OK",
+    "timestamp": "2026-09-19T02:30:40.073314+00:00",
+    "previous_hash": "10713761b82d75a748fd7d54a5cf2a97381437f5ffc2d86b69eb46c07e9a3efe",
+    "hash": "0c259a1e9a4412ad2e711026607a75762127943bba31bf02de4c27f8ef51d4f7"
+  },
+  {
+    "sequence": 53,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "assessment_id": "simulation-reassessment-16a6ce1917ec",
+      "control_id": "MS.AAD.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.073511+00:00",
+      "raw": {
+        "path": "evidence/018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b.json",
+        "sha256": "018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "80b1bb7058bba06444d27ea0087e8e7ceece4cc6feb7b2a7769fe1ed128f7f38",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.074273+00:00",
+    "previous_hash": "0c259a1e9a4412ad2e711026607a75762127943bba31bf02de4c27f8ef51d4f7",
+    "hash": "ee845af5d1a5f869cb81072f3a87231c21c3edbdd5f6b39172ed881b9cff0135"
+  },
+  {
+    "sequence": 54,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "assessment_id": "simulation-reassessment-16a6ce1917ec",
+      "control_id": "MS.AAD.3.6v1",
+      "observed_at": "2026-09-19T02:30:40.073511+00:00",
+      "raw": {
+        "path": "evidence/018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b.json",
+        "sha256": "018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "45e96348b27d88b45ce933364962bf3c631985bfce7303ec40184e0dc77b8a7b",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.074370+00:00",
+    "previous_hash": "ee845af5d1a5f869cb81072f3a87231c21c3edbdd5f6b39172ed881b9cff0135",
+    "hash": "2deaa66dee01ca36cc291c12d158d16f5f3025778a427f99258fd98416aa9397"
+  },
+  {
+    "sequence": 55,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "assessment_id": "simulation-reassessment-16a6ce1917ec",
+      "control_id": "MS.EXO.5.1v1",
+      "observed_at": "2026-09-19T02:30:40.073511+00:00",
+      "raw": {
+        "path": "evidence/018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b.json",
+        "sha256": "018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "dd87119d792c2c3392795223beeba793023a408a2ffd437924567e8404810a46",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.074483+00:00",
+    "previous_hash": "2deaa66dee01ca36cc291c12d158d16f5f3025778a427f99258fd98416aa9397",
+    "hash": "80ae66379815550d5ed343c6d61a9bdb0046ddb03f0b92537e9438fc652c8992"
+  },
+  {
+    "sequence": 56,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "assessment_id": "simulation-reassessment-16a6ce1917ec",
+      "control_id": "MS.EXO.7.1v1",
+      "observed_at": "2026-09-19T02:30:40.073511+00:00",
+      "raw": {
+        "path": "evidence/018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b.json",
+        "sha256": "018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "bf7115208eea67e3a475b101bb8e58cb9158ebabb6b0ff310deebf3e86087bf0",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.074595+00:00",
+    "previous_hash": "80ae66379815550d5ed343c6d61a9bdb0046ddb03f0b92537e9438fc652c8992",
+    "hash": "165c3b701c01b219975b8c7f72f6c8cf0a39455e578e29dbff3dcabbe3cfb06d"
+  },
+  {
+    "sequence": 57,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "assessment_id": "simulation-reassessment-16a6ce1917ec",
+      "control_id": "MS.TEAMS.4.1v1",
+      "observed_at": "2026-09-19T02:30:40.073511+00:00",
+      "raw": {
+        "path": "evidence/018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b.json",
+        "sha256": "018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b"
+      },
+      "status": "PASS"
+    },
+    "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "result": "PASS",
+    "timestamp": "2026-09-19T02:30:40.074704+00:00",
+    "previous_hash": "165c3b701c01b219975b8c7f72f6c8cf0a39455e578e29dbff3dcabbe3cfb06d",
+    "hash": "caf0d538a3a5feb426de234ec424c8c02ba172287c2f3b7a0862865514eb38ca"
+  },
+  {
+    "sequence": 58,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "assessment_id": "simulation-reassessment-16a6ce1917ec",
+      "control_id": "MS.TEAMS.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.073511+00:00",
+      "raw": {
+        "path": "evidence/018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b.json",
+        "sha256": "018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "1a4fc29b089220da0baf03a2adefaec792d1d0fcf0f6d2b3ba2d0447bfcbdaa8",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.074787+00:00",
+    "previous_hash": "caf0d538a3a5feb426de234ec424c8c02ba172287c2f3b7a0862865514eb38ca",
+    "hash": "c608f586750182e488edf111bb3753ec560f1fe8353d082c4862a2ac0595ead6"
+  },
+  {
+    "sequence": 59,
+    "action": "REASSESSED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "assessment_id": "simulation-reassessment-16a6ce1917ec",
+      "control_id": "MS.SHAREPOINT.1.1v1",
+      "observed_at": "2026-09-19T02:30:40.073511+00:00",
+      "raw": {
+        "path": "evidence/018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b.json",
+        "sha256": "018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b"
+      },
+      "status": "FAIL"
+    },
+    "finding_id": "57fb2522fa3788a3acd5fd802c074535dbc58925fad96d8686a95d0c74ee7c39",
+    "result": "FAIL",
+    "timestamp": "2026-09-19T02:30:40.074870+00:00",
+    "previous_hash": "c608f586750182e488edf111bb3753ec560f1fe8353d082c4862a2ac0595ead6",
+    "hash": "43483846e32dff267398b3008c72a95d9123a2689aa18253271f6ddd9783f2f5"
+  },
+  {
+    "sequence": 60,
+    "action": "ASSESSMENT_IMPORTED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "path": "evidence/018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b.json",
+      "sha256": "018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b"
+    },
+    "finding_id": "",
+    "result": "COMPLETE",
+    "timestamp": "2026-09-19T02:30:40.074894+00:00",
+    "previous_hash": "43483846e32dff267398b3008c72a95d9123a2689aa18253271f6ddd9783f2f5",
+    "hash": "3948d0595c24815e5f3526a32656e458ce31b7691f15b8ee6803eafaec7090c9"
+  },
+  {
+    "sequence": 61,
+    "action": "VERIFIED",
+    "actor": "lab-verification-reviewer",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "after": {
+        "path": "evidence/95e48458f3ef05e3842fb73ad82d2419ea668325e72724277c613487b78500df.json",
+        "sha256": "95e48458f3ef05e3842fb73ad82d2419ea668325e72724277c613487b78500df"
+      },
+      "assessment_id": "simulation-reassessment-16a6ce1917ec",
+      "before": {
+        "path": "evidence/dcaf55990c74e9362a5a42e0b7648671bb9f6d4b703ad102a65e1cb23eb79108.json",
+        "sha256": "dcaf55990c74e9362a5a42e0b7648671bb9f6d4b703ad102a65e1cb23eb79108"
+      },
+      "before_assessment_id": "simulation-recovered-ba956e259ed0",
+      "execution": {
+        "path": "evidence/676768ce2c814a0b9ebe2588b52d836eb06747414925d80a7d9a9e168781f6da.json",
+        "sha256": "676768ce2c814a0b9ebe2588b52d836eb06747414925d80a7d9a9e168781f6da"
+      },
+      "mode": "SIMULATION",
+      "reassessment": {
+        "path": "evidence/018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b.json",
+        "sha256": "018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b"
+      },
+      "verification_source": "independent-lab-reader",
+      "verified_at": "2026-09-19T02:30:40.145612+00:00"
+    },
+    "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "result": "OK",
+    "timestamp": "2026-09-19T02:30:40.145745+00:00",
+    "previous_hash": "3948d0595c24815e5f3526a32656e458ce31b7691f15b8ee6803eafaec7090c9",
+    "hash": "ae038c7d6a29e244f9c2a5f1308c6acc787eace1be25d8d0618f5c3f9a5f1fca"
+  },
+  {
+    "sequence": 62,
+    "action": "CLOSED",
+    "actor": "lab-closure-reviewer",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "after": {
+        "path": "evidence/95e48458f3ef05e3842fb73ad82d2419ea668325e72724277c613487b78500df.json",
+        "sha256": "95e48458f3ef05e3842fb73ad82d2419ea668325e72724277c613487b78500df"
+      },
+      "assessment_id": "simulation-reassessment-16a6ce1917ec",
+      "before": {
+        "path": "evidence/dcaf55990c74e9362a5a42e0b7648671bb9f6d4b703ad102a65e1cb23eb79108.json",
+        "sha256": "dcaf55990c74e9362a5a42e0b7648671bb9f6d4b703ad102a65e1cb23eb79108"
+      },
+      "before_assessment_id": "simulation-recovered-ba956e259ed0",
+      "execution": {
+        "path": "evidence/676768ce2c814a0b9ebe2588b52d836eb06747414925d80a7d9a9e168781f6da.json",
+        "sha256": "676768ce2c814a0b9ebe2588b52d836eb06747414925d80a7d9a9e168781f6da"
+      },
+      "mode": "SIMULATION",
+      "reassessment": {
+        "path": "evidence/018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b.json",
+        "sha256": "018b50bbd73140c26cac91207e686a8bf298a6e9a72308f52e979925a97af50b"
+      },
+      "verification_source": "independent-lab-reader",
+      "verified_at": "2026-09-19T02:30:40.145612+00:00"
+    },
+    "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "result": "OK",
+    "timestamp": "2026-09-19T02:30:40.147176+00:00",
+    "previous_hash": "ae038c7d6a29e244f9c2a5f1308c6acc787eace1be25d8d0618f5c3f9a5f1fca",
+    "hash": "ce4672449802e6efea55e445c7af638769472c16c30b98c0fcaef67d426808d4"
+  },
+  {
+    "sequence": 63,
+    "action": "TICKET_UPDATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "1"
+    },
+    "finding_id": "1a4fc29b089220da0baf03a2adefaec792d1d0fcf0f6d2b3ba2d0447bfcbdaa8",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.147747+00:00",
+    "previous_hash": "ce4672449802e6efea55e445c7af638769472c16c30b98c0fcaef67d426808d4",
+    "hash": "3cbddc33c72479b2e46336d72ff632351ff275eef2ef0de15012c0ee8fc9ae23"
+  },
+  {
+    "sequence": 64,
+    "action": "TICKET_UPDATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "2"
+    },
+    "finding_id": "45e96348b27d88b45ce933364962bf3c631985bfce7303ec40184e0dc77b8a7b",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.148060+00:00",
+    "previous_hash": "3cbddc33c72479b2e46336d72ff632351ff275eef2ef0de15012c0ee8fc9ae23",
+    "hash": "2ea88d7f5145f97fb1bf92fb3c94eba4bcd004cdaf14d10a9f04dd46b7f863ce"
+  },
+  {
+    "sequence": 65,
+    "action": "TICKET_UPDATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "3"
+    },
+    "finding_id": "57fb2522fa3788a3acd5fd802c074535dbc58925fad96d8686a95d0c74ee7c39",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.148344+00:00",
+    "previous_hash": "2ea88d7f5145f97fb1bf92fb3c94eba4bcd004cdaf14d10a9f04dd46b7f863ce",
+    "hash": "08a5f356be50ab4adbfb733f805d5701e2898c34babb5ce51e4a54a558801be1"
+  },
+  {
+    "sequence": 66,
+    "action": "TICKET_UPDATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "4"
+    },
+    "finding_id": "80b1bb7058bba06444d27ea0087e8e7ceece4cc6feb7b2a7769fe1ed128f7f38",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.148751+00:00",
+    "previous_hash": "08a5f356be50ab4adbfb733f805d5701e2898c34babb5ce51e4a54a558801be1",
+    "hash": "5dafd57d813664fed9e56d8a2efdb3d7aec4805bc14273a277b17c386c5a7abe"
+  },
+  {
+    "sequence": 67,
+    "action": "TICKET_UPDATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "5"
+    },
+    "finding_id": "ac7b2984e4750e9777dcdfe91aec07a054ead1cd4c96e5567f77bf467f981fdb",
+    "result": "closed",
+    "timestamp": "2026-09-19T02:30:40.149140+00:00",
+    "previous_hash": "5dafd57d813664fed9e56d8a2efdb3d7aec4805bc14273a277b17c386c5a7abe",
+    "hash": "eb8d79918cff204afd7f8c449079930f634599a95820f860eb087de7cf67ca49"
+  },
+  {
+    "sequence": 68,
+    "action": "TICKET_UPDATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "6"
+    },
+    "finding_id": "bf7115208eea67e3a475b101bb8e58cb9158ebabb6b0ff310deebf3e86087bf0",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.149404+00:00",
+    "previous_hash": "eb8d79918cff204afd7f8c449079930f634599a95820f860eb087de7cf67ca49",
+    "hash": "363d8b39f9f60a5fbb11b2d8d251ff211741c5f68d2c2386fe52505aa33c1d0b"
+  },
+  {
+    "sequence": 69,
+    "action": "TICKET_UPDATED",
+    "actor": "pipeline",
+    "assessment_id": "simulation-reassessment-16a6ce1917ec",
+    "evidence_reference": {
+      "provider": "github-mock",
+      "ticket_id": "7"
+    },
+    "finding_id": "dd87119d792c2c3392795223beeba793023a408a2ffd437924567e8404810a46",
+    "result": "open",
+    "timestamp": "2026-09-19T02:30:40.150882+00:00",
+    "previous_hash": "363d8b39f9f60a5fbb11b2d8d251ff211741c5f68d2c2386fe52505aa33c1d0b",
+    "hash": "c1cb54eebfbb9f019b5060892716f728bf369ffa4497f7b40173a89b34367b6c"
+  }
+]

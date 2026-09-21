@@ -1,0 +1,122 @@
+[
+  {
+    "path": "README.md",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/README.md",
+    "sha256": "478efd3c23016dda4a27a71fa70050195fd22eabb19dba5239ae16c8ec5f7ce8",
+    "bytes": 12264
+  },
+  {
+    "path": "RELEASES.md",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/RELEASES.md",
+    "sha256": "7b3aff94db53e6a0ee3edb215ff4087d7e588c4bdb0abddf3db49112a0c9350b",
+    "bytes": 4568
+  },
+  {
+    "path": "PowerShell/ScubaGear/ScubaGear.psd1",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/PowerShell/ScubaGear/ScubaGear.psd1",
+    "sha256": "799c500009b3d3fa43dec414fcb3c88959b674156a9fee3d2bed1104108f19a9",
+    "bytes": 4912
+  },
+  {
+    "path": "PowerShell/ScubaGear/baselines/teams.md",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/PowerShell/ScubaGear/baselines/teams.md",
+    "sha256": "571959c26d68b1e04b293f29b0cf7728e6ed2e3b962c9c5ed877d0a6476df68d",
+    "bytes": 42278
+  },
+  {
+    "path": "PowerShell/ScubaGear/baselines/aad.md",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/PowerShell/ScubaGear/baselines/aad.md",
+    "sha256": "080e670d321e80ceb5f010673e07934c01cb75eab2ae57b2a546f4248ae77cd1",
+    "bytes": 63212
+  },
+  {
+    "path": "PowerShell/ScubaGear/baselines/sharepoint.md",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/PowerShell/ScubaGear/baselines/sharepoint.md",
+    "sha256": "012e7e43be95cef77ea798197c82394bacb14f74a69dd45f633287b78cd149b1",
+    "bytes": 16032
+  },
+  {
+    "path": "PowerShell/ScubaGear/baselines/exo.md",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/PowerShell/ScubaGear/baselines/exo.md",
+    "sha256": "6b7f8072b0453146a7498cdacfa2cd135f4a9cba12042e9fb9a3404afd16f0c1",
+    "bytes": 75251
+  },
+  {
+    "path": "PowerShell/ScubaGear/Rego/TeamsConfig.rego",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/PowerShell/ScubaGear/Rego/TeamsConfig.rego",
+    "sha256": "c5b7dc9b8e6f205e037525a8fcb853ab435c1f3dee1fdeec0ef3c95478afe0fd",
+    "bytes": 20480
+  },
+  {
+    "path": "PowerShell/ScubaGear/Sample-Reports/ScubaResults_fa5589b7-d528-4f80.json",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/PowerShell/ScubaGear/Sample-Reports/ScubaResults_fa5589b7-d528-4f80.json",
+    "sha256": "8746a9ea9142d04ed80f957bf6cdc57e950da6fa9def1b1f16b79886311dee64",
+    "bytes": 1919694
+  },
+  {
+    "path": "PowerShell/ScubaGear/mappings/scuba-to-nist-sp-800-53-r5-fedramp-high.csv",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/PowerShell/ScubaGear/mappings/scuba-to-nist-sp-800-53-r5-fedramp-high.csv",
+    "sha256": "9901d1373bed5cff4541359ece9b45cd73a50c9f4f6fe07a56fb0af037ec2d5f",
+    "bytes": 3584
+  },
+  {
+    "path": "PowerShell/ScubaGear/Modules/Providers/ExportTeamsProvider.psm1",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/PowerShell/ScubaGear/Modules/Providers/ExportTeamsProvider.psm1",
+    "sha256": "82f482f058be0537c93a2ed3096693e4a748ef1dab04ff8ee248d6bd8ae03b23",
+    "bytes": 3695
+  },
+  {
+    "path": "docs/prerequisites/dependencies.md",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/docs/prerequisites/dependencies.md",
+    "sha256": "b5552648833cf25b4c1c802d8cc84ec563b45d6380792bb6335ade9002577777",
+    "bytes": 4686
+  },
+  {
+    "path": "docs/prerequisites/permissions.md",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/docs/prerequisites/permissions.md",
+    "sha256": "ec06939d757feb58c2e3f64851fd266d573836c5159d8748c1ee68e0cb2d89f7",
+    "bytes": 687
+  },
+  {
+    "path": "docs/prerequisites/interactive.md",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/docs/prerequisites/interactive.md",
+    "sha256": "40d7b3b8358be0e217291d9ef52a6c3cf4c7cab638269caaa229c697227b3778",
+    "bytes": 3368
+  },
+  {
+    "path": "docs/prerequisites/noninteractive.md",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/docs/prerequisites/noninteractive.md",
+    "sha256": "e40f8c235648e48ea89cdffe32b10928c80a4b3bfc937a000a0a1846771c9c27",
+    "bytes": 9331
+  },
+  {
+    "path": "docs/execution/reports.md",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/docs/execution/reports.md",
+    "sha256": "6899608c6c24efd82fa41cd0b7abedfb6d39e8a812eb5e55e74980c4cc3f80a6",
+    "bytes": 2300
+  },
+  {
+    "path": "docs/misc/assumptions.md",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/docs/misc/assumptions.md",
+    "sha256": "98b6e436a37b7ef3338a2d30e17c5b37c3817af9cc823eeab16c6aa91c0ffb8b",
+    "bytes": 1151
+  },
+  {
+    "path": "docs/misc/mappings.md",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/docs/misc/mappings.md",
+    "sha256": "5c975e320ff652c16bc25469cd8a9257f675101735092c7443de7ba973127644",
+    "bytes": 733
+  },
+  {
+    "path": "docs/misc/tooloutputschema.md",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/docs/misc/tooloutputschema.md",
+    "sha256": "190d2fc1e65c76003b1c2618c098c8160ec74bf3eea395cc53975d7c88dc2902",
+    "bytes": 44755
+  },
+  {
+    "path": "docs/configuration/parameters.md",
+    "url": "https://github.com/cisagov/ScubaGear/blob/v1.8.0/docs/configuration/parameters.md",
+    "sha256": "98a2302a8dc00c885a40e530fb56437a898884c88604f8e66ada435bb37500a1",
+    "bytes": 19292
+  }
+]
